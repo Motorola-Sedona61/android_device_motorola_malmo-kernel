@@ -1,17 +1,12 @@
-/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 /*
- * File: if_phonet.h
+ * This file is auto-generated. Modifications will be lost.
  *
- * Phonet interface kernel definitions
- *
- * Copyright (C) 2008 Nokia Corporation. All rights reserved.
+ * See https://android.googlesource.com/platform/bionic/+/master/libc/kernel/
+ * for more information.
  */
 #ifndef LINUX_IF_PHONET_H
 #define LINUX_IF_PHONET_H
-
-#define PHONET_MIN_MTU		6	/* pn_length = 0 */
-#define PHONET_MAX_MTU		65541	/* pn_length = 0xffff */
-#define PHONET_DEV_MTU		PHONET_MAX_MTU
-
-
-#endif /* LINUX_IF_PHONET_H */
+#define PHONET_MIN_MTU 6
+#define PHONET_MAX_MTU 65541
+#define PHONET_DEV_MTU PHONET_MAX_MTU
+#endif

@@ -1,16 +1,15 @@
-/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/*
+ * This file is auto-generated. Modifications will be lost.
+ *
+ * See https://android.googlesource.com/platform/bionic/+/master/libc/kernel/
+ * for more information.
+ */
 #ifndef _LINUX_SIGNAL_H
 #define _LINUX_SIGNAL_H
-
 #include <asm/signal.h>
 #include <asm/siginfo.h>
-
-#define SS_ONSTACK	1
-#define SS_DISABLE	2
-
-/* bit-flags */
-#define SS_AUTODISARM	(1U << 31)	/* disable sas during sighandling */
-/* mask for all SS_xxx flags */
-#define SS_FLAG_BITS	SS_AUTODISARM
-
-#endif /* _LINUX_SIGNAL_H */
+#define SS_ONSTACK 1
+#define SS_DISABLE 2
+#define SS_AUTODISARM (1U << 31)
+#define SS_FLAG_BITS SS_AUTODISARM
+#endif

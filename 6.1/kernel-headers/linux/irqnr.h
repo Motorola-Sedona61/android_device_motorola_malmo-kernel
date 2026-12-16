@@ -1,4 +1,6 @@
 /*
- * There isn't anything here anymore, but the file must not be empty or patch
- * will delete it.
+ * This file is auto-generated. Modifications will be lost.
+ *
+ * See https://android.googlesource.com/platform/bionic/+/master/libc/kernel/
+ * for more information.
  */

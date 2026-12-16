@@ -1,16 +1,17 @@
-/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/*
+ * This file is auto-generated. Modifications will be lost.
+ *
+ * See https://android.googlesource.com/platform/bionic/+/master/libc/kernel/
+ * for more information.
+ */
 #ifndef _XT_CONNSECMARK_H_target
 #define _XT_CONNSECMARK_H_target
-
 #include <linux/types.h>
-
 enum {
-	CONNSECMARK_SAVE = 1,
-	CONNSECMARK_RESTORE,
+  CONNSECMARK_SAVE = 1,
+  CONNSECMARK_RESTORE,
 };
-
 struct xt_connsecmark_target_info {
-	__u8 mode;
+  __u8 mode;
 };
-
-#endif /*_XT_CONNSECMARK_H_target */
+#endif

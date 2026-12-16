@@ -1,8 +1,10 @@
-/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/*
+ * This file is auto-generated. Modifications will be lost.
+ *
+ * See https://android.googlesource.com/platform/bionic/+/master/libc/kernel/
+ * for more information.
+ */
 #ifndef _LINUX_STRING_H_
 #define _LINUX_STRING_H_
-
-/* We don't want strings.h stuff being used by user stuff by accident */
-
 #include <string.h>
-#endif /* _LINUX_STRING_H_ */
+#endif
